@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Monde Fantastique de Clément : Humour, Amour et 0/20</title>
+    <style>
+        /* CSS INTÉGRÉ POUR LA SIMPLICITÉ */
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif; /* Police fun */
+            background-color: #ffe6f0; /* Rose pâle joyeux */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #ff69b4; /* Rose vif */
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            text-shadow: 3px 3px #ad005a; /* Ombre plus marquée */
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-style: italic;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+            padding: 12px 0;
+            position: sticky; /* Reste en haut au défilement */
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            display: inline-block;
+            transition: background-color 0.4s ease-in-out, transform 0.2s ease-in-out;
+            font-weight: bold;
+            font-size: 1.1em;
+            border-radius: 5px;
+            margin: 0 5px;
+        }
+
+        nav a:hover {
+            background-color: #ff69b4; /* Rose vif au survol */
+            transform: scale(1.05); /* Effet de zoom */
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px; /* Taille légèrement réduite */
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .section {
+            background-color: white;
+            padding: 35px;
+            margin-bottom: 40px;
+            border-radius: 15px; /* Bords plus arrondis */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            border-left: 8px solid #ff69b4; /* Bordure rose */
+            animation: fadeIn 1s ease-out; /* Animation d'apparition */
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section h2 {
+            color: #ad005a; /* Rose plus foncé */
+            border-bottom: 3px dashed #ffc0cb; /* Ligne pointillée fun */
+            padding-bottom: 15px;
+            margin-top: 0;
+            font-size: 2em;
+            text-align: center;
+        }
+
+        .section p {
+            text-align: center;
+            font-size: 1.1em;
+            margin-top: 20px;
+            line-height: 1.8;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px; /* Espacement plus grand */
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .gallery-item {
+            flex-basis: calc(100% - 25px); /* Image seule prend 100% */
+            text-align: center;
+            background-color: #fffacd; /* Jaune pâle amusant */
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            border: 2px dashed #ff69b4; /* Bordure amusante */
+        }
+
+        .gallery-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border: 5px solid #ffc0cb; /* Bordure épaisse */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .gallery-item img:hover {
+            transform: scale(1.02); /* Petit zoom au survol */
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #333;
+            color: white;
+            font-size: 0.9em;
+            margin-top: 50px;
+        }
+        
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            nav a {
+                padding: 8px 10px;
+                font-size: 0.9em;
+                margin: 0 2px;
+            }
+            .section {
+                padding: 20px;
+            }
+            .section h2 {
+                font-size: 1.5em;
+            }
+        }
+        @media (max-width: 480px) {
+            nav a {
+                display: block;
+                margin: 5px auto;
+                width: fit-content;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌟 LE PHÉNOMÈNE CLÉMENT 🌟</h1>
+        <p>Plus qu'un homme, une légende. Parfois à quatre pattes, souvent en col roulé.</p>
+    </header>
+
+    <nav>
+        <a href="#clones">L'Armée Clones</a>
+        <a href="#patte">Le Yoga Canin</a>
+        <a href="#fier">Fierté Absolue</a>
+        <a href="#trisomie-bw">Coeur d'Or</a>
+        <a href="#fortnite">Maître Gamer</a>
+        <a href="#puceau">La Star Disney</a>
+        <a href="#trisomie-bb">Mini Héro</a>
+        <a href="#nivea">Crème Folie</a>
+        <a href="#couple">Amour Infini</a>
+        <a href="#minorant">Le 0/20 Glorieux</a>
+    </nav>
+
+    <div class="container">
+
+        <div id="clones" class="section">
+            <h2>👶 Les Clones à Moustaches : L'Invasion Clément</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a90860.jpg" alt="Enfants déguisés avec des lunettes et des moustaches">
+                </div>
+            </div>
+            <p><strong>Titre : "Opération Multiplication."</strong> Un jour, Clément a décidé de cloner sa propre image pour peupler la Terre. Il a réussi. La preuve : ils ont tous sa monture de lunettes. Le monde est-il prêt pour 16 Cléments déguisés en dinosaures, pirates, et abeilles magiques ? Non, clairement pas.</p>
+        </div>
+
+        <div id="patte" class="section">
+            <h2>🌿 Le Yoga Canin : Quand Clément Retrouve la Terre</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a908be.jpg" alt="Clément souriant à quatre pattes dans l'herbe">
+                </div>
+            </div>
+            <p><strong>Titre : "Le Retour à la Terre."</strong> Quand le stress de son 0/20 (on en reparlera, ne vous inquiétez pas) devient trop fort, Clément se retire dans la nature pour pratiquer cette posture unique. C'est l'étape 1 du régime végétal : essayer de devenir soi-même une plante. Observez la langue de la victoire, c'est crucial.</p>
+        </div>
+
+        <div id="fier" class="section">
+            <h2>🏳️‍🌈 Fierté Absolue : Un Message Écrit en Gros (et sans T-shirt)</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a9087f.jpg" alt="Clément torse nu avec pancarte Gay et Fier">
+                </div>
+            </div>
+            <p><strong>Titre : "La Fierté sans T-Shirt."</strong> Un homme engagé, prêt à affronter la foule et le jugement (mais surtout la foule) pour ses convictions. Remarquez la sangle de fortune pour tenir la pancarte. C'est ça, la vraie détermination : quand vous n'avez même pas le temps de trouver de la ficelle solide pour votre message essentiel. Respect.</p>
+        </div>
+
+        <div id="trisomie-bw" class="section">
+            <h2>🎗️ Coeur d'Or : Le Selfie de la Sensibilisation</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a908a0.jpg" alt="Clément en noir et blanc pour la Trisomie 21">
+                </div>
+            </div>
+            <p><strong>Titre : "Le Modèle du Turtleneck Engagé."</strong> En noir et blanc, Clément pose pour une cause qui lui tient à cœur : la sensibilisation à la Trisomie 21. Il tient son téléphone, probablement pour vérifier s'il est assez beau pour la cause. (Il l'est. Mais il se méfie toujours).</p>
+        </div>
+
+        <div id="fortnite" class="section">
+            <h2>🎮 Maître Gamer : Athlète d'eSport, ou Juste un Peu Accro ?</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a90900.jpg" alt="Avatar style dessin animé de Clément avec un outil Fortnite">
+                </div>
+            </div>
+            <p><strong>Titre : "Clément : Le Jeu, C'est la Vie."</strong> Si vous cherchiez l'explication à son légendaire 0/20 (oui, on y revient toujours), la voici. Clément est un héros de la Battle Royale, un métier bien plus valorisant que n'importe quel diplôme universitaire. Le pull à col roulé, même sur un avatar, c'est la grande classe.</p>
+        </div>
+
+        <div id="puceau" class="section">
+            <h2>🎬 La Star Disney : Le Film Que Personne n'Attendait (mais qu'on va adorer)</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a90be9.jpg" alt="Affiche Disney Puceau avec Clément et son chat">
+                </div>
+            </div>
+            <p><strong>Titre : "Le Prince du Tapis Roulant (de Pizzas)."</strong> L'affiche du film que nous attendons tous. L'histoire magique d'un homme qui doit faire face au monde extérieur, mais qui préfère sa pile de manettes PS4 et la compagnie fidèle de son chat. Remarquez la pizza sur la pile de jeux : un chef-d'œuvre de l'art de vivre domestique.</p>
+        </div>
+
+        <div id="trisomie-bb" class="section">
+            <h2>💖 Mini Héro, Grand Message : Sensibilisation 2.0</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a908e0.jpg" alt="Bébé en noir et blanc pour la Trisomie 21">
+                </div>
+            </div>
+            <p><strong>Titre : "Le Regard Qui Fait Fondre (et Réfléchir)."</strong> Une autre image puissante pour la sensibilisation à la Trisomie 21. C'est peut-être la seule personne au monde qui porte mieux les lunettes de Clément que Clément lui-même. Absolument adorable.</p>
+        </div>
+
+        <div id="nivea" class="section">
+            <h2>🧴 Crème Folie : La Publicité NIVEA Revigorée par Clément</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a90ba9.jpg" alt="Clément avec crème NIVEA sur le visage">
+                </div>
+            </div>
+            <p><strong>Titre : "L'Homme qui Voulait Devenir un Schtroumpf (ou une meringue)."</strong> La routine beauté de Clément, où l'hydratation passe avant tout, y compris la décence et le bon sens. Le slogan ("J'aime m'en étaler partout") ajoute une dimension douteuse mais assumée à sa marque de fabrique. On espère qu'il n'a pas mangé la crème.</p>
+        </div>
+
+        <div id="couple" class="section">
+            <h2>💋 Amour Infini : Un Baiser Qui Fait Rêver (et Envie)</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a90bc8.jpg" alt="Clément embrassant son compagnon">
+                </div>
+            </div>
+            <p><strong>Titre : "Couple Goals : Le Col Roulé et le Complet."</strong> Une scène de tendresse et d'élégance. Notez la symétrie des cols roulés sous les vestons. Le style avant tout, même en plein baiser passionné. Un amour sans limite... mais avec un bon tailleur et une coiffure impeccable.</p>
+        </div>
+
+        <div id="minorant" class="section">
+            <h2>😭 Le 0/20 Glorieux : La Chute du Héros Académique</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="image_a9083f.jpg" alt="Clément pleurant avec des 0/20 de partout">
+                </div>
+            </div>
+            <p><strong>Titre : "La Pluie de Zéros (et de Larmes)."</strong> Le moment le plus tragique, mais aussi le plus emblématique, de la vie de Clément. La preuve que l'on peut être beau, drôle, engagé et avoir une moyenne absolument catastrophique. Remarquez la concentration de 0/20 sur les feuilles flottantes. C'est presque un exploit artistique en soi.</p>
+        </div>
+
+    </div> 
+
+    <footer>
+        <p>&copy; 2025 Le Monde Fantastique de Clément. Un site non officiel, 100% humour et (probablement) quelques bugs. (Et 100% de la faute de l'IA, bien sûr).</p>
+    </footer>
+    
+</body>
+</html>
